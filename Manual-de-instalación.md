@@ -129,5 +129,3 @@ C:\Users\USUARIO\AppData\Local\AppInventario\
 
 - Uso local sin navegador (no es aplicación web)
 
-
-
