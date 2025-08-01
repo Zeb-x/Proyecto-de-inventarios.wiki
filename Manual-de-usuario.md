@@ -1,0 +1,1 @@
+# Manual de usuario de App de Inventarios
