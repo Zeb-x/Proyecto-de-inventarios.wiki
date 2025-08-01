@@ -1,4 +1,4 @@
-# Manual de usuario de App de Gestión de Inventarios
+# Manual de usuario - App de Gestión de Inventarios
 
 ## Introducción
 
