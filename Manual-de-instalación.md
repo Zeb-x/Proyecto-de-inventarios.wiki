@@ -31,13 +31,13 @@ java -version
 > [!NOTE]
 > En caso de no tener JDK instalado, instalar desde_ [JDK 17+](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 
-### Paso 2: Obtener archivo .exe _AppInventarioLauncher.exe_
+### Paso 2: Obtener archivo .exe `AppInventarioLauncher.exe`
 
 - Este archivo contiene el .jar embebido.
 
 ### Paso 3: Ejecutar archivo .exe
 
-- Hacer doble clic sobre _AppInventarioLauncher.exe_
+- Hacer doble clic sobre `AppInventarioLauncher.exe`
 
 > [!TIP]
 > En caso de que aparezca alguna advertencia de seguridad de Windows hacer clic en "Más información" → "Ejecutar de todas formas"
@@ -89,7 +89,7 @@ api.key=clave_api_123
 
 Una vez configurada la base de datos y API:
 
-- Hacer doble clic en _AppInventarioLauncher.exe_
+- Hacer doble clic en `AppInventarioLauncher.exe`
 
 - Esperar a que se abra la interfaz de la app 
 
