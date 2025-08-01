@@ -84,7 +84,7 @@ La pantalla principal muestra **Menú** con las siguientes secciones:
 ## Preguntas Frecuentes (FAQ)
 
 ### ¿Qué hacer en caso de que la aplicación no abra?
-- Verificar que Java esté instalado **Revisar [Manual de instalación](https://github.com/Zeb-x/Proyecto-de-inventarios/wiki/Manual-de-instalaci%C3%B3n)**
+- Verificar que Java esté instalado **Revisar [Manual de instalación](https://github.com/Zeb-x/Proyecto-de-inventarios/wiki/Manual-de-instalaci%C3%B3n) sección Instalación de la Aplicación**
 - Intentar ejecutar como administrador
 
 ### ¿Qué pasa si se pierde la conexión con la base de datos?
