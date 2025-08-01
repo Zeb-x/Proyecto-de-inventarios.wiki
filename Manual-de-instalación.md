@@ -29,7 +29,7 @@ java -version
 ```
 
 > [!NOTE]
-> En caso de no tener JDK instalado, instalar desde_ [JDK 17+](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+> En caso de no tener JDK instalado, instalar desde [JDK 17+](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 
 ### Paso 2: Obtener archivo .exe `AppInventarioLauncher.exe`
 
