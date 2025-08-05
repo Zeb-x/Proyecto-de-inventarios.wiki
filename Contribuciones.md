@@ -1,8 +1,11 @@
 # Contribuciones - App de Gestión de Inventarios
 
-¡Gracias por querer contribuir en este proyecto! Esta es una aplicación de escritorio generada a partir de una aplicación web construida con **Spring Boot**, **Spring Security**, **Thymeleaf** y **Java**, que utiliza una **base de datos externa en MySQL** y expone funcionalidades a través de una **API REST**.
-
-Tu colaboración nos ayuda a mejorar y evolucionar esta herramienta de gestión de inventarios.
+¡Gracias por querer contribuir en este proyecto! 
+<br>
+Esta es una aplicación de escritorio generada a partir de una aplicación web construida con **Spring Boot**, **Spring Security**, **Thymeleaf** y **Java**, que utiliza una **base de datos externa en MySQL** y expone funcionalidades a través de una **API REST**.
+<br>
+<br>
+Tu colaboración nos ayuda a mejorar esta aplicación de gestión de inventarios.
 
 ***
 ## Prerrequisitos
