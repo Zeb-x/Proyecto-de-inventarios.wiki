@@ -1,5 +1,31 @@
 # Manual de Instalación - App de Gestión de Inventarios (Spring Boot + MySQL)
 
+
+## Contenido:
+**I. [Requisitos del sistema](#Requisitos-del-sistema)**
+1. Sistema Operativo
+2. Software Necesario
+3. Hardware Recomendado
+
+**II. [Instalación de la Aplicación](#Instalación-de-la-Aplicación)**
+1. Paso 1: Verificar que Java esté instalado
+2. Paso 2: Obtener archivo .exe `AppInventarioLauncher.exe`
+3. Paso 3: Ejecutar archivo .exe
+4. Configuración de la Base de Datos (MySQL)
+
+**III. [Editar archivo de configuración](#Editar-archivo-de-configuración)**
+
+**IV. [Configuración de la API](#Configuración-de-la-API)**
+
+**V. [Ejecución de la Aplicación](#Ejecución-de-la-Aplicación)**
+
+**VI. [Solución de problemas](#Solución-de-problemas)**
+
+**VII. [Desinstalación](#Desinstalación)**
+
+**VIII. [Información Adicional](#Información-Adicional)**
+
+
 ## Requisitos del Sistema
 
 ### Sistema Operativo
