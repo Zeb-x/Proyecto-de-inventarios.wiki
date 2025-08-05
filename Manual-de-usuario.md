@@ -1,5 +1,30 @@
 # Manual de usuario - App de Gestión de Inventarios
 
+## Contenido:
+
+**I. [Introducción](#Introducción)**
+
+**II. [Requisitos Previos](#Requisitos-Previos)**
+
+**III. [Inicio de la Aplicación](#Inicio-de-la-Aplicación)**
+
+**IV. [Pantalla Principal](#Pantalla-Principal)**
+
+**V. [Gestión de Productos](#Gestión-de-Productos)**
+1. Ver productos existentes
+2. Agregar nuevo producto (solo para administradores)
+3. Editar o eliminar un producto
+4. Entradas de Inventario
+5. Salidas de Inventario
+
+**VI. [Cerrar sesión y salir](#Cerrar-sesión-y-salir)**
+
+**VII. [Preguntas Frecuentes](#Preguntas-Frecuentes)**
+1. ¿Qué hacer en caso de que la aplicación no abra?
+2. ¿Qué pasa si se pierde la conexión con la base de datos?
+3. ¿Se puede deshacer una entrada o salida?
+4. ¿Como desinstalar la aplicación?
+
 ## Introducción
 
 La Aplicación de Gestión de Inventarios permite controlar entradas, salidas y stock de productos en tiempo real. Está diseñada para ser ejecutada localmente en equipos con Windows 10 o superior, sin necesidad de navegador ni conexión a Internet (salvo para accesar a la base de datos/API).
@@ -58,14 +83,14 @@ La pantalla principal muestra **Menú** con las siguientes secciones:
 > [!WARNING]
 > Solo los administradores pueden realizar cambios.
 
-## Entradas de Inventario
+### Entradas de Inventario
 
 1. Ir a **Entradas**
 2. Hacer clic en **Nueva entrada**
 3. Seleccionar producto, cantidad y motivo de ingreso
 5. Hacer clic en **Guardar**.
 
-## Salidas de Inventario
+### Salidas de Inventario
 
 1. Ir a **Salidas**
 2. Hacer clic en **Nueva salida**
@@ -81,7 +106,7 @@ La pantalla principal muestra **Menú** con las siguientes secciones:
 - Para salir de la app por completo, cerrar la ventana o usar el botón **Salir**
 
 
-## Preguntas Frecuentes (FAQ)
+## Preguntas Frecuentes
 
 ### ¿Qué hacer en caso de que la aplicación no abra?
 - Verificar que Java esté instalado **_Revisar [Manual de instalación](https://github.com/Zeb-x/Proyecto-de-inventarios/wiki/Manual-de-instalaci%C3%B3n) sección_ Instalación de la Aplicación**
