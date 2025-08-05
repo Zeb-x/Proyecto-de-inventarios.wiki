@@ -50,7 +50,7 @@
 
 - Abrir la consola de Windows (CMD o PowerShell) y ejecutar:
 
-```
+```bash
 java -version
 ```
 
@@ -86,13 +86,13 @@ java -version
 
 Ejemplo de ubicación del archivo:
 
-```
+```bash
 C:\AppInventario\config\application.properties
 ```
 
 Ejemplo de configuración:
 
-```
+```properties
 spring.datasource.url=jdbc:mysql://192.168.1.50:3306/inventario_db
 spring.datasource.username=usuario_inventario
 spring.datasource.password=clave_segura
@@ -106,7 +106,7 @@ spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 Configurar en el mismo archivo. 
 Ejemplo:
 
-```
+```properties
 api.url=https://api.empresa.com/v1/inventario
 api.key=clave_api_123
 ```
@@ -135,13 +135,13 @@ La interfaz no responde | Fallo en la BD o API | Revisar conexiones de red y cre
 - Eliminar la carpeta de instalación manualmente.
 Ejemplo:
 
-```
+```bash
 C:\AppInventario\
 ```
 
 - Limpiar registros o archivos de configuración (opcional):
 
-```
+```bash
 C:\Users\USUARIO\AppData\Local\AppInventario\
 ```
 
