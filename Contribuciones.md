@@ -43,14 +43,14 @@ Para clonar un repositorio, debes ingresar el siguiente comando en tu **cmd** o 
 ```
 3. **Construir proyecto con Maven**
 
-Deberás ingresar el siguiente comando en tu **cmd** o **powershell**:
+Deberás ingresar el siguiente comando en tu **consola**:
 
 ```bash
 mvn clean install
 ```
 4. **Ejecutar aplicación**
 
-Deberás ingresar el siguiente comando en tu **cmd** o **powershell**:
+Deberás ingresar el siguiente comando en tu **consola**:
 
 ```bash
 mvn spring-boot:run
